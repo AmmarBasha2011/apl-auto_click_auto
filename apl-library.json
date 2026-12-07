@@ -1,0 +1,20 @@
+{
+  "name": "auto_click_auto",
+  "package": "auto-click-auto",
+  "version": "1.0.0",
+  "title": "مكتبة auto_click_auto — مكتبة auto_click_auto للغة APL للغة APL",
+  "description": "مكتبة auto_click_auto للغة APL. كلمات عربية للغة APL تلف حزمة auto_click_auto.",
+  "entry": "auto_click_auto_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "auto-click-auto"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "auto_click_auto"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-auto_click_auto"
+}
