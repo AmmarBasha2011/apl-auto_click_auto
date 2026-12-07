@@ -2,7 +2,7 @@
   "name": "auto_click_auto",
   "package": "auto-click-auto",
   "version": "1.0.0",
-  "title": "مكتبة auto_click_auto — مكتبة auto_click_auto للغة APL للغة APL",
+  "title": "مكتبة auto_click_auto للغة APL",
   "description": "مكتبة auto_click_auto للغة APL. كلمات عربية للغة APL تلف حزمة auto_click_auto.",
   "entry": "auto_click_auto_funcs.py",
   "license": "PSF-2.0",
